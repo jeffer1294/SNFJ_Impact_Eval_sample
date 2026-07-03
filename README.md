@@ -74,8 +74,8 @@ Other specifications using csid and robustness tests are showing other interesti
 
 | | |
 |---|---|
-| ![Trends – new cases](figures/trend_ln_entrados.png) | ![Event study – national](figures/es_nat_ln_terminados.png) |
-| Raw trends, treated vs. never-treated | Event study, national TWFE |
+| ![Trends – new cases](figures/trend_ln_entrados.png) | ![Event study – new cases, national](figures/es_nat_ln_entrados.png) |
+| Raw trends, treated vs. never-treated | Event study, new cases, national TWFE |
 
 ---
 
