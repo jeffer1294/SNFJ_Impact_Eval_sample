@@ -1,0 +1,20 @@
+# Stata logs
+*.smcl
+*.log
+logs/*.smcl
+logs/*.log
+
+# Raw data (not distributed - reference pipeline only)
+data/raw/
+data/raw data/
+
+# Generated LaTeX tables (rebuilt by scripts 6 and 8)
+*.tex
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+
+# NOTE: the cleaned analysis datasets in data/ (master_v3, familia,
+# pensiones, violencia .dta) ARE tracked on purpose.
